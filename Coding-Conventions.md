@@ -1,15 +1,16 @@
 The following guidelines should be followed by all contributors seeking to add to the Solaris Skunk Werks code.
 
-Tabs
+##Tabs
 Tabs should be four spaces.
 
-Bracket Convention
+##Bracket Convention
 Brackets should follow the convention below.
+
     public String ActualName() {
         return "Primitive Industrial Structure (Quad)";
     }
 
-JavaDoc
+##JavaDoc
 Although not followed in the past, future contributions should make use of properly entered JavaDoc.
 
     /**
